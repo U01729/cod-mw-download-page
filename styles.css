@@ -1,0 +1,720 @@
+/* ============================================
+   Call of Duty: Modern Warfare II/III Website
+   Professional Dark Theme CSS
+   ============================================ */
+
+/* Root Variables */
+:root {
+    --primary-color: #1a1a1a;
+    --secondary-color: #2d2d2d;
+    --accent-color: #00d400;
+    --accent-dark: #00a000;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --border-color: #404040;
+    --warning-color: #ff6b6b;
+    --success-color: #51cf66;
+    --transition: all 0.3s ease;
+}
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 3.5rem;
+    text-shadow: 0 4px 20px rgba(0, 212, 0, 0.3);
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 1.8rem;
+    color: var(--text-primary);
+}
+
+h4 {
+    font-size: 1.3rem;
+    color: var(--text-secondary);
+}
+
+h5 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.8rem;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--accent-dark);
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+
+.header {
+    position: relative;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 3rem;
+}
+
+.header-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 212, 0, 0.1) 100%);
+    z-index: 2;
+}
+
+.header-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    animation: fadeInDown 1s ease-out;
+}
+
+.game-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 4px 20px rgba(0, 212, 0, 0.5);
+    letter-spacing: 3px;
+}
+
+.game-subtitle {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.game-info {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+.info-badge {
+    background-color: rgba(0, 212, 0, 0.1);
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ============================================
+   VIDEO SECTION
+   ============================================ */
+
+.video-section {
+    background-color: var(--secondary-color);
+    padding: 3rem 0;
+    margin-bottom: 3rem;
+    border-top: 3px solid var(--accent-color);
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background-color: var(--accent-color);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 212, 0, 0.2);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+/* ============================================
+   INFO SECTION
+   ============================================ */
+
+.info-section {
+    padding: 3rem 0;
+    margin-bottom: 3rem;
+}
+
+.info-box {
+    background-color: var(--secondary-color);
+    border-left: 5px solid var(--accent-color);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.info-box h3 {
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.info-list {
+    list-style: none;
+    padding: 0;
+}
+
+.info-list li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+.info-list li:last-child {
+    border-bottom: none;
+}
+
+.info-list strong {
+    color: var(--accent-color);
+}
+
+/* ============================================
+   DOWNLOADS SECTION
+   ============================================ */
+
+.downloads-section {
+    padding: 3rem 0;
+    margin-bottom: 3rem;
+}
+
+.download-category {
+    margin-bottom: 3rem;
+    background-color: var(--secondary-color);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.category-title {
+    font-size: 1.8rem;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.addon-subsection {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.addon-subsection:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.subsection-title {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    border-left: 4px solid var(--accent-color);
+}
+
+.download-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+    gap: 1.5rem;
+}
+
+.download-item:hover {
+    border-color: var(--accent-color);
+    box-shadow: 0 5px 20px rgba(0, 212, 0, 0.1);
+}
+
+.download-item.important-item {
+    background: linear-gradient(135deg, rgba(0, 212, 0, 0.05) 0%, rgba(0, 212, 0, 0.02) 100%);
+    border: 2px solid var(--accent-color);
+}
+
+.item-info {
+    flex: 1;
+}
+
+.item-info h4 {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.item-info h5 {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.item-description {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+.warning-text {
+    color: var(--warning-color);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: var(--transition);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.download-btn:hover {
+    background-color: var(--accent-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 212, 0, 0.3);
+    text-decoration: none;
+}
+
+.download-btn.important-btn {
+    background-color: var(--warning-color);
+    color: white;
+}
+
+.download-btn.important-btn:hover {
+    background-color: #ff5252;
+}
+
+/* ============================================
+   GUIDE SECTION
+   ============================================ */
+
+.guide-section {
+    padding: 3rem 0;
+    margin-bottom: 3rem;
+}
+
+.guide-box {
+    background-color: var(--secondary-color);
+    border-left: 5px solid var(--accent-color);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.guide-box h3 {
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.guide-list {
+    list-style: decimal;
+    padding-left: 2rem;
+    color: var(--text-secondary);
+}
+
+.guide-list li {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.guide-list strong {
+    color: var(--accent-color);
+}
+
+.guide-list ul {
+    list-style: circle;
+    margin-top: 0.5rem;
+    margin-left: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.guide-list ul li {
+    margin-bottom: 0.5rem;
+}
+
+.notes-list {
+    list-style: none;
+    padding: 0;
+}
+
+.notes-list li {
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+    background-color: var(--primary-color);
+    border-left: 4px solid var(--accent-color);
+    border-radius: 4px;
+    color: var(--text-secondary);
+}
+
+.notes-list li::before {
+    content: '✓ ';
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-right: 0.5rem;
+}
+
+/* ============================================
+   FOOTER SECTION
+   ============================================ */
+
+.footer {
+    background-color: var(--secondary-color);
+    border-top: 3px solid var(--accent-color);
+    padding: 3rem 0;
+    margin-top: 3rem;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-text {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.footer-text strong {
+    color: var(--accent-color);
+    font-size: 1.1rem;
+}
+
+.footer-link {
+    color: var(--accent-color);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.footer-link:hover {
+    color: var(--accent-dark);
+    text-decoration: underline;
+}
+
+.footer-copyright {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+    .game-title {
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+    }
+
+    .game-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .game-info {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .info-badge {
+        width: 100%;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .section-title::after {
+        width: 80px;
+    }
+
+    .download-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .download-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .guide-list {
+        padding-left: 1.5rem;
+    }
+
+    .guide-list ul {
+        margin-left: 1rem;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    .header {
+        height: 350px;
+    }
+
+    .game-title {
+        font-size: 2rem;
+        letter-spacing: 0.5px;
+    }
+
+    .game-subtitle {
+        font-size: 0.95rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    h4 {
+        font-size: 1.1rem;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .download-category {
+        padding: 1.5rem;
+    }
+
+    .category-title {
+        font-size: 1.3rem;
+    }
+
+    .subsection-title {
+        font-size: 1.1rem;
+    }
+
+    .download-item {
+        padding: 1rem;
+    }
+
+    .item-description {
+        font-size: 0.85rem;
+    }
+
+    .download-btn {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.75rem;
+    }
+
+    .info-box {
+        padding: 1.5rem;
+    }
+
+    .guide-box {
+        padding: 1.5rem;
+    }
+
+    .guide-box h3 {
+        font-size: 1.3rem;
+    }
+
+    .guide-list {
+        padding-left: 1.2rem;
+    }
+
+    .notes-list li {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .footer-text {
+        font-size: 0.85rem;
+    }
+
+    .footer-copyright {
+        font-size: 0.75rem;
+    }
+
+    .video-container {
+        padding-bottom: 56.25%;
+    }
+}
+
+/* Extra Small Devices (320px and below) */
+@media (max-width: 320px) {
+    .game-title {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .download-btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.7rem;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    .header {
+        height: 300px;
+    }
+
+    .download-btn {
+        display: none;
+    }
+
+    .footer {
+        border-top: 2px solid var(--accent-color);
+    }
+}
